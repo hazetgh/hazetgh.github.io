@@ -27,7 +27,7 @@
 
   --text-primary: var(--dfs-midnight-indigo);
   --text-secondary: var(--dfs-slate-600);
-  --text-muted: var(--dfs-slate-500);
+  --text-muted: var(--dfs-slate-600);
   --text-on-dark: var(--dfs-slate-50);
   --text-on-dark-muted: var(--dfs-slate-300);
 
