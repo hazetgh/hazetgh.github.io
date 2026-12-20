@@ -44,9 +44,7 @@
   --grid-pattern-dark:
     linear-gradient(to right, rgba(0, 206, 255, 0.06) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(0, 206, 255, 0.06) 1px, transparent 1px);
-  --grid-pattern-light:
-    linear-gradient(to right, rgba(27, 53, 184, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(27, 53, 184, 0.04) 1px, transparent 1px);
+  --page-grid-color: rgba(27, 53, 184, 0.04);
   --grid-size: 24px;
 
   --accent-bar-bg: linear-gradient(
@@ -79,7 +77,9 @@ html {
 body {
   margin: 0;
   background-color: var(--bg-page);
-  background-image: var(--grid-pattern-light);
+  background-image:
+    linear-gradient(to right, var(--page-grid-color) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--page-grid-color) 1px, transparent 1px);
   background-size: var(--grid-size) var(--grid-size);
   color: var(--text-primary);
   font-family: var(--font-body);
@@ -121,6 +121,7 @@ h1, h2, h3 {
 @supports (color: light-dark(white, black)) {
   :root {
     color-scheme: light dark;
+    --page-grid-color: light-dark(rgba(27, 53, 184, 0.04), rgba(0, 206, 255, 0.06));
     --bg-page: light-dark(var(--dfs-slate-50), var(--bg-dark));
     --bg-surface: light-dark(white, var(--bg-dark-surface));
     --text-primary: light-dark(var(--dfs-midnight-indigo), white);
