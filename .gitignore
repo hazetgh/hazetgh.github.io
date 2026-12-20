@@ -14,3 +14,7 @@ Desktop.ini
 *.tmp
 *.log
 *~
+
+# Local analysis materials
+/agents.md
+/docs/
