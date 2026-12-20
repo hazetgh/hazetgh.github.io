@@ -8,11 +8,15 @@
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#150D32">
   <link rel="canonical" href="https://zembrowski.net/">
+  <link rel="alternate" hreflang="pl" href="https://zembrowski.net/">
+  <link rel="alternate" hreflang="en" href="https://zembrowski.net/en/">
+  <link rel="alternate" hreflang="x-default" href="https://zembrowski.net/">
 
   <meta property="og:type" content="profile">
   <meta property="profile:first_name" content="Hubert">
   <meta property="profile:last_name" content="Zembrowski">
   <meta property="og:locale" content="pl_PL">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:url" content="https://zembrowski.net/">
   <meta property="og:title" content="Hubert Zembrowski — Applied AI, R&amp;D, Filozofia">
   <meta property="og:description" content="Hubert Zembrowski, CEO Dream Factory Solutions, badacz i wykładowca UKSW. Publikacje IEEE i Springer o uczeniu maszynowym oraz prezentacje z filozofii.">
@@ -32,7 +36,7 @@
         "@id": "https://zembrowski.net/#website",
         "url": "https://zembrowski.net/",
         "name": "Hubert Zembrowski",
-        "inLanguage": "pl"
+        "inLanguage": ["pl", "en"]
       },
       {
         "@type": "ProfilePage",
@@ -218,6 +222,10 @@
 
   <header class="hero">
     <div class="container">
+      <nav class="languages" aria-label="Język strony">
+        <span aria-current="page">PL</span>
+        <a href="./en/" lang="en" hreflang="en" aria-label="English">EN</a>
+      </nav>
       <label class="theme-picker" hidden>
         Motyw
         <select id="theme">
