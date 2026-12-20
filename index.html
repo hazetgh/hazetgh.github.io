@@ -203,6 +203,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    try {
+      const theme = localStorage.getItem('theme');
+      if (theme === 'light' || theme === 'dark') {
+        document.documentElement.style.colorScheme = theme;
+      }
+    } catch { /* Storage may be disabled. */ }
+  </script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -210,6 +218,30 @@
 
   <header class="hero">
     <div class="container">
+      <label class="theme-picker" hidden>
+        Motyw
+        <select id="theme">
+          <option value="system">Systemowy</option>
+          <option value="light">Jasny</option>
+          <option value="dark">Ciemny</option>
+        </select>
+      </label>
+      <script>
+        const picker = document.getElementById('theme');
+        const root = document.documentElement;
+        if (CSS.supports('color', 'light-dark(white, black)')) {
+          picker.value = root.style.colorScheme || 'system';
+          picker.parentElement.hidden = false;
+          picker.addEventListener('change', () => {
+            const theme = picker.value === 'system' ? '' : picker.value;
+            root.style.colorScheme = theme;
+            try {
+              if (theme) localStorage.setItem('theme', theme);
+              else localStorage.removeItem('theme');
+            } catch { /* Keep the current selection for this visit. */ }
+          });
+        }
+      </script>
       <div class="hero-top">
         <div class="hero-copy">
           <p class="eyebrow">Warszawa · Informatyka · Applied AI · Filozofia</p>

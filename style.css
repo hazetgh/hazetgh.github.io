@@ -117,6 +117,54 @@ h1, h2, h3 {
 }
 
 /* Górny pasek akcentowy */
+@supports (color: light-dark(white, black)) {
+  :root {
+    color-scheme: light dark;
+    --bg-page: light-dark(var(--dfs-slate-50), var(--bg-dark));
+    --bg-surface: light-dark(white, var(--bg-dark-surface));
+    --text-primary: light-dark(var(--dfs-midnight-indigo), white);
+    --text-secondary: light-dark(var(--dfs-slate-600), var(--dfs-slate-300));
+    --text-muted: var(--text-secondary);
+    --border-subtle: light-dark(var(--dfs-slate-200), var(--border-on-dark));
+  }
+
+  main {
+    --dfs-historical-indigo: light-dark(#1B35B8, #CBD5E1);
+    --dfs-modern-indigo: light-dark(#5319FB, #F1F5F9);
+  }
+
+  main a:not(.card) {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  main .featured-bar {
+    border-color: light-dark(#CBD5E1, var(--border-on-dark));
+  }
+}
+
+.theme-picker {
+  position: absolute;
+  top: 0.45rem;
+  right: 1.15rem;
+  font: 500 0.8rem var(--font-mono);
+  color-scheme: dark;
+}
+
+.theme-picker select {
+  font: inherit;
+  padding: 0.35rem;
+  color: var(--text-on-dark);
+  background: var(--bg-dark-surface);
+  border: 1px solid var(--border-on-dark);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.theme-picker select:focus-visible {
+  outline: 2px solid var(--dfs-electric-cyan);
+}
+
 .accent-bar {
   height: 4px;
   background: var(--accent-bar-bg);
@@ -372,6 +420,7 @@ h1, h2, h3 {
 .footer {
   margin-top: 1.5rem;
   background: var(--dfs-slate-100);
+  background: light-dark(var(--dfs-slate-100), var(--bg-dark-surface));
   border-top: 1px solid var(--border-subtle);
   padding: 1.35rem 0;
   font-size: 0.82rem;
