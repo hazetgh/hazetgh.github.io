@@ -2,7 +2,7 @@
 
 Personal academic and professional homepage of **Hubert Zembrowski** (Co-Founder & CEO at Dream Factory Solutions, Researcher & Lecturer at the Institute of Computer Science, UKSW Warsaw).
 
-**Live site:** [https://hazetgh.github.io/](https://hazetgh.github.io/)
+**Live site:** [https://zembrowski.net/](https://zembrowski.net/)
 
 ## Structure
 
