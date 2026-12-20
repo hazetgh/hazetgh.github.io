@@ -4,6 +4,7 @@
    ========================================================================== */
 
 :root {
+  --tile-accent: rgba(0, 206, 255, 0.45);
   /* Paleta bazowa */
   --dfs-midnight-indigo: #150D32;
   --dfs-pure-white: #FFFFFF;
@@ -140,6 +141,10 @@ h1, h2, h3 {
 
   main .featured-bar {
     border-color: light-dark(#CBD5E1, var(--border-on-dark));
+  }
+
+  main .pub-venue {
+    color: light-dark(var(--dfs-modern-indigo), var(--dfs-electric-cyan));
   }
 }
 
@@ -516,15 +521,27 @@ h1, h2, h3 {
   padding: 0.85rem 0.95rem;
   background: rgba(30, 21, 66, 0.82);
   border: 1px solid var(--border-on-dark);
-  border-top: 2px solid rgba(0, 206, 255, 0.45);
   border-radius: var(--radius-sm);
 }
 
-.matrix-cell dt {
+.dark-theme .pub-item {
+  border-left: 1px solid var(--border-on-dark);
+}
+
+.matrix-cell,
+.dark-theme :is(.pub-item, .card, .featured-bar) {
+  border-top: 2px solid var(--tile-accent);
+}
+
+.matrix-cell dt,
+.dark-theme .pub-venue {
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--dfs-electric-cyan);
+}
+
+.matrix-cell dt {
   margin: 0 0 0.25rem;
 }
 

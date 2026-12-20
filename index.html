@@ -239,10 +239,18 @@
         const root = document.documentElement;
         if (CSS.supports('color', 'light-dark(white, black)')) {
           picker.value = root.style.colorScheme || 'system';
+          const systemDark = matchMedia('(prefers-color-scheme: dark)');
+          function updateTheme() {
+            const dark = picker.value === 'system' ? systemDark.matches : picker.value === 'dark';
+            root.classList.toggle('dark-theme', dark);
+          }
+          updateTheme();
+          systemDark.addEventListener('change', updateTheme);
           picker.parentElement.hidden = false;
           picker.addEventListener('change', () => {
             const theme = picker.value === 'system' ? '' : picker.value;
             root.style.colorScheme = theme;
+            updateTheme();
             try {
               if (theme) localStorage.setItem('theme', theme);
               else localStorage.removeItem('theme');
