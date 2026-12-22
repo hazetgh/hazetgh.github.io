@@ -18,7 +18,7 @@ My research focuses on applications of artificial intelligence in computer scien
 
 My talks explore the philosophy of mind, the philosophy of artificial intelligence and logic.
 
-[Selected publications](https://zembrowski.net/en/#publikacje) · [Presentation archive](https://zembrowski.net/slides/) · [Google Scholar](https://scholar.google.com/citations?user=CgsWaQ4AAAAJ) · [ORCID](https://orcid.org/0009-0007-8757-593X) · [ResearchGate](https://www.researchgate.net/profile/Hubert-Zembrowski)
+[Selected publications](https://zembrowski.net/en/#publikacje) · [Presentation archive](https://zembrowski.net/slides/en/) · [Google Scholar](https://scholar.google.com/citations?user=CgsWaQ4AAAAJ) · [ORCID](https://orcid.org/0009-0007-8757-593X) · [ResearchGate](https://www.researchgate.net/profile/Hubert-Zembrowski)
 
 ## About this repository
 
